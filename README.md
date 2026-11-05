@@ -16,6 +16,22 @@
 
 ---
 
+## Approved Visual Design — LOCKED
+
+**The TrillionAI Ecosystem Core Command Centre is now the approved private, internal-only design.** It is the full-ecosystem revenue and operational overview presented through an authorised TrillionAI Manager integration. Its design is distinct from Manager's customer-facing commercial SaaS dashboard.
+
+The approved layout contains a unified revenue KPI strip, product-by-product earnings, revenue trends, live service health, a connected-product topology, current autonomous actions, approvals/alerts, opportunities, financial reconciliation, and verified completed activities.
+
+**Visual direction:** dark navy command centre, neon cyan/violet/blue, luminous borders, signature purple-blue mountain imagery, consistent TrillionAI product iconography, compact information-rich cards, and accessible responsive layouts.
+
+**Design contract:** [LOCKED Ecosystem Command Centre](design/LOCKED_ECOSYSTEM_COMMAND_CENTRE.md).
+
+Only authorised TrillionAI internal identities may see the proprietary product portfolio or financial data. All example figures in the approved illustration are **demonstration values**, not live revenue. The rendered reference image has not yet been committed as a binary asset; the locked layout/behaviour specification is tracked in Git.
+
+**Important:** Manager must use separately authorised APIs and least-privilege permissions; the design approval does not authorise connecting other products or activating privileged automation.
+
+---
+
 ## 1. Overview
 
 **TrillionAI Ecosystem Core** is the private operational intelligence, orchestration, and infrastructure coordination platform for the entire TrillionAI Tech organisation.
