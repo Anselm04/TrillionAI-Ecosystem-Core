@@ -27,6 +27,10 @@ Owner: Anselm04 / TrillionAI Tech
 | 9 | [TrillionAI Tech website](https://github.com/Anselm04/trillionaitech-website) | Existing site content and publishing commits | Playwright, PostHog community, Medusa | Validate current product claims, privacy/terms, checkout links and actual working acquisition journey |
 | 10 | [TrillionEngine](https://github.com/Anselm04/TrillionEngine) | Active C++ seL4 research and security probe commits | OPA, OpenTelemetry, Syft, Cosign where applicable | Independent C++ engine source/test/build qualification before game-specific integrations |
 
+## Planned product lanes not found as dedicated repositories
+
+The available connected GitHub repository search did **not** return separate repositories named TrillionAI Secure, TrillionAI Education, or TrillionAI Elite at this audit point. Do not imply that those products are implemented or completed. TrillionAI Secure is still a planned seL4-inspired security platform and should not be confused with the independent `TrillionAI-Audit` reference-driven verification product or `TrillionEngine` security experiments. Education and Elite remain planned product/business delivery lanes until real source repositories or implementation evidence is established.
+
 ## Current engineering work — AppForge first
 
 - Confirmed bug: ordinary customer signup and protected API flow incorrectly required a phone and Twilio SMS.
