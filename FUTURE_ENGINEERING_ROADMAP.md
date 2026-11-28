@@ -56,6 +56,12 @@ Apply the existing charter through five questions in every material product, eng
 
 If an answer is negative or uncertain, reconsider the approach, document trade-offs and seek evidence or customer feedback as appropriate. Customer satisfaction must not become secondary to technological advancement, revenue targets or expansion. Apply this checklist alongside existing safety, security, legal, reliability and approval requirements; it consolidates the preceding commitments into a practical decision tool rather than creating additional engineering scope.
 
+### Independent customer advocacy and enduring governance
+
+Establish an independent customer advocate function with a mandate separate from revenue and growth optimisation, protected escalation to the owner or designated independent reviewer, and defined review gates for decisions likely to disadvantage customers. Record concerns, decisions, evidence, conflicts of interest and authorised exceptions; unresolved material risks must not be silently overridden by another agent. Review changes to customer protections through version-controlled governance and explicit approval, with periodic independent assessment as management, investors, staffing and automation evolve. Do not permit incentives or targets to reward deceptive practices, unnecessary expenditure or premature complaint closure.
+
+Recommend the least-cost suitable option based on the customer's actual needs; disclose when TrillionAI cannot meet a requirement and identify suitable alternatives where appropriate, including options outside the ecosystem. Disclose commercial conflicts or referral incentives. Do not sell an unsuitable product merely to generate revenue.
+
 ### Proposed implementation and qualification controls (subject to detailed approval)
 
 - Maintain a public capability and pricing truth register backed by TestLab evidence; reconcile claims with actual release versions and supported environments.
@@ -90,6 +96,8 @@ Design for non-technical beginners and professionals alike. Provide plain-langua
 Establish consistent customer-facing standards across products for transparent pricing, usage budgets, capability evidence, support and escalation, error accountability, ownership, portability, cancellation, accessibility, and respectful feedback. Capture every concern without requiring proof as a condition of listening or preventive design. Convert concerns into traceable requirements and independent TestLab scenarios. Test representative beginner and professional journeys from discovery through purchase, completion, supported deployment/export, help, cancellation and data retrieval. Include usability research with real consenting users, task completion, customer effort, satisfaction, accessibility, billing accuracy and support resolution metrics. Verify actual outcomes and clearly disclose unsupported or untested capabilities.
 
 Proposed shared frameworks FUT-004 through FUT-006 implement this direction after existing capabilities are reconciled. No duplicate engineering, scope expansion, spending, live billing or deployment is authorised. This is a future ecosystem-wide qualification requirement; detailed acceptance thresholds and commercial remediation policies require separate approval. Do not claim that all problems can be eliminated or that these capabilities are already implemented.
+
+Extend independent customer-perspective qualification to the additional controls in FUT-004 through FUT-006: proactive assistance without intrusive monitoring, first meaningful outcome, suitable-plan recommendations, proof before purchase, authorised context handoffs, checkpoint restoration, advance change notices, issue ownership and resolution, voluntary exit feedback and independent advocate escalation. Establish measurable acceptance criteria before implementation; test adverse scenarios, permission boundaries, false positives and failures as well as successful journeys. Preserve the distinction between a proposed control and verified operational capability.
 
 **Design promise:** Easy to understand. Easy to navigate. Easy to trust. Easy to use. Easy to leave. Worth staying for.
 
@@ -306,6 +314,10 @@ Owner-approved on 2026-11-29. Continuously learn from customer feedback, includi
 ### Responsibilities and proposed scope
 Manager and Marketing coordinate research and prioritisation; Universal Connect provides permitted source adapters; Audit preserves provenance; TestLab independently verifies TrillionAI solutions. Collect permitted reviews, community feedback, support themes, product documentation and pricing information; include positive feedback and competitor strengths. Accept every expressed concern for internal learning without requiring proof, including isolated and conflicting accounts. Preserve context and source dates, deduplicate without erasing distinct experiences, track severity, themes, frequency and sampling limitations, and distinguish reported perceptions from independently established facts for external claims. Map each concern to preventive controls, usability improvements, communication, accountable owners and test evidence. Include TrillionAI's own feedback and monitor recurrence. Use privacy-preserving aggregation, authorised access and transparent methodology. No fabricated reviews, prohibited scraping, harassment or unsupported public allegations.
 
+### Additional customer insight coverage
+
+Include customers who never purchase, disengage without complaining, cancel, return or voluntarily recommend a product. Use optional interviews, exit surveys and consent-aware aggregate journey analytics to understand purchasing barriers, silent dissatisfaction and successful outcomes. Never require feedback to cancel or use intrusive tracking; respect opt-outs and distinguish observed behaviour from inferred motivations.
+
 ### Validation
 Pilot a permitted source set; evaluate theme accuracy and coverage, trace concerns to requirements and independent tests; measure actual customer outcomes before wider rollout. Commercial reuse requires separate tenant, privacy and support qualification.
 
@@ -320,6 +332,15 @@ Owner-approved on 2026-11-29. Establish reusable customer-first experience and p
 ### Responsibilities and proposed scope
 Ecosystem Core coordinates internal standards; Manager orchestrates customer success; Identity and Secure enforce permissions and privacy; AppForge and product teams implement reusable interfaces; Observability and Audit track reliability and evidence; TestLab qualifies independently. Provide upfront subscription and usage pricing, third-party cost disclosures, budgets, approval gates and billing alerts; verified capability registry with release-specific evidence, prerequisites and limitations; customer ownership and export controls, straightforward cancellation and accessible data retrieval; supported deployment guidance; respectful support, human escalation, complaint tracking and error attribution. Design fair remediation and refund/credit policies for separate approval and applicable consumer rights, without promising blanket refunds or free retries. Make customer effort, satisfaction, successful outcomes, unexpected charges, support resolution and voluntary retention measurable. Ensure accessibility, privacy, localisation and consistent controls across products. No hidden fees, coercive retention, deceptive claims or manipulative interfaces.
 
+### Additional preventive customer protections
+
+- Proactive care: detect repeated task failures or stalled journeys from permitted operational signals and offer proportionate, dismissible help before frustration escalates.
+- Financial suitability: implement the charter's least-cost suitable recommendation principle, identify overlapping subscriptions or unnecessary services and offer cost-saving choices without unauthorised plan changes.
+- Proof before payment: provide representative demonstrations, qualified examples, safe previews or clearly bounded trials where sustainable; disclose scope, costs and any renewal terms before commitment.
+- Work continuity: preserve customer work with appropriate checkpoints, version history, backups and tested restoration, with explicit retention limits and recovery expectations.
+- Advance notice: communicate material price, renewal, feature and service changes before they take effect as appropriate; explain impacts and provide migration or export options where feasible. Define notice periods before launch and handle urgent security changes responsibly.
+- Issue ownership: assign unresolved concerns a responsible case owner, status and next action; communicate progress and delays, support escalation or reopening, and measure resolution quality rather than premature closure. Apply the existing charter's independently governed advocacy and approved remediation policies.
+
 ### Validation
 Reconcile existing controls first; establish traceable common standards and independently test representative end-to-end customer journeys, billing, cancellation, portability, supported deployment, accessibility, failure recovery and support. Use consenting user research and measured outcomes; approve rollout only after evidence and owner review.
 
@@ -333,6 +354,10 @@ Owner-approved on 2026-11-29. Give customers one understandable entry point to t
 
 ### Responsibilities and proposed scope
 Manager coordinates goal understanding and task routing; Interactive Agent Engine supplies conversational and optional voice interfaces; AppForge and product teams deliver shared Flutter UI components with Node.js/TypeScript orchestration; Universal Connect exposes authorised capability interfaces; Identity and Secure enforce scopes and tenant boundaries; TestLab and Observability validate usability, reliability and accessibility. Provide a natural-language entry point such as "What would you like to accomplish today?", unified search and navigation, guided onboarding, contextual assistance, beginner and professional modes with reversible switching, accessible multimodal interaction, clear progress and understandable errors. Confirm requirements proportionately, explain recommended products and alternatives, expose costs, prerequisites and limitations before commitment, and obtain explicit approvals for spending and consequential actions. Preserve direct product access, source/API controls where supported, cancellation and portability. Avoid forced bundles, opaque routing, unsupported capability promises, manipulative personalisation and unnecessary collection of personal data. Keep private Ecosystem Core administration separate from public interfaces.
+
+### Additional continuity and first-value requirements
+
+Guide each new customer toward a meaningful first successful outcome appropriate to their goal, without artificial completion metrics or pressure to purchase. Measure time to first verified value and identify avoidable barriers. Preserve authorised context across product and support handoffs so customers need not repeat information unnecessarily; allow customers to inspect, correct, restrict or withdraw shared context. Enforce consent, purpose limitation, tenant isolation and retention controls, and require confirmation when context may be stale or materially ambiguous.
 
 ### Validation
 Prototype representative novice and professional journeys; test with consenting users and assistive technologies; measure task success, comprehension, navigation effort, errors, accessibility, customer satisfaction and safe approval handling. Independently qualify routing, tenant isolation, recovery and supported workflows before phased rollout.
