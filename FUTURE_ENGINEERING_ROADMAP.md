@@ -38,6 +38,12 @@ Recorded 2026-11-29 following the owner's articulation of customer trust, satisf
 - Protect customer privacy, security and autonomy. Avoid deceptive marketing, fabricated reviews, manipulative interfaces and coercive retention.
 - Treat customer complaints and failures as opportunities for accountable remediation and improvement. Encourage genuine voluntary referrals and feedback, including negative feedback.
 
+### Competitive differentiation — Preserve the human connection
+
+Owner-approved principle (2026-11-29): make human understanding and the emotional quality of the customer experience an enduring competitive advantage built into the ecosystem. AI performance and feature counts are enabling measures, not substitutes for customer outcomes. Evaluate technical improvements against their practical effect on ease of use, confidence, feeling heard, dignity and satisfaction; do not optimise speed, automation or revenue at the expense of those outcomes.
+
+Interpret "the customer is always right" as an unconditional commitment to hear, understand, respect and treat customers fairly, not an obligation to accept every factual assertion or fulfil unsafe, unlawful or impossible requests. If a technically correct system leaves a customer confused or unheard, treat that as a potential experience defect under the existing feedback doctrine and human-first qualification standard. Preserve this principle as the company scales, and earn differentiation through demonstrated customer outcomes rather than unsupported claims about competitors.
+
 ### Proposed implementation and qualification controls (subject to detailed approval)
 
 - Maintain a public capability and pricing truth register backed by TestLab evidence; reconcile claims with actual release versions and supported environments.
