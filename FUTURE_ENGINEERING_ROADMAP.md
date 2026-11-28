@@ -290,6 +290,18 @@ Owner approved and locked this strategic direction on 2026-11-29. AI agents may 
 - Measure paid customer acquisition, channel performance, conversion, retention, cost, margin and customer outcomes; distinguish causal evidence from correlations.
 - Offer qualified capabilities to other businesses commercially after internal validation and separate multi-tenant qualification.
 
+### AI discovery measurement and brand protection refinements
+
+Operationalise the existing AI discoverability and acquisition requirements through a platform-independent measurement framework:
+
+- Track brand mentions, recommendations and cited sources across supported AI search and assistant channels using permitted interfaces and representative customer-question sets. Distinguish mentions, citations and recommendations; measure competitor share of voice and relevant recommendation gaps without assuming access to private user queries.
+- Maintain repeatable benchmarks segmented by model, version where available, geography, language, prompt intent, date and repeated samples. Report sample size, variability, limitations and coverage; do not equate sampled visibility with population-wide market share.
+- Analyse citation sources and content gaps to improve useful, accurate public information. Audit authorised crawler access, indexability, structured data and public content readability while preserving private data boundaries and site access policies.
+- Extend existing consent-aware attribution to AI-originated referrals, qualified leads and paid conversions where observable; report unknown attribution separately and avoid unsupported causal claims.
+- Coordinate with Secure to detect suspected brand impersonation, lookalike domains and fraudulent storefronts using permitted public signals. Review findings before external reports or enforcement; avoid automatic accusations, intrusive surveillance or unauthorised takedowns. Provide customer-facing verified-domain guidance where appropriate.
+
+Reuse existing Marketing analytics, Universal Connect adapters, Secure monitoring and TestLab verification rather than building duplicate systems. Independently qualify benchmark reproducibility, crawler checks, attribution accuracy and impersonation false-positive handling before rollout. No artificial backlinks, fabricated mentions, guaranteed AI rankings or attempts to manipulate assistant recommendations. These are deferred refinements under the existing activation gate.
+
 ### Guardrails
 
 No spam, fabricated traffic, reviews, endorsements, covert tracking, deceptive search manipulation or guaranteed rankings/revenue. Respect platform terms, privacy, customer choice, consumer protection and data rights. No unauthorised purchases, negotiations, commitments or spending; preserve owner approvals and customer delegated authority. Sandbox transactions first. Do not expose private Ecosystem Core data or internal credentials.
@@ -317,6 +329,10 @@ Manager and Marketing coordinate research and prioritisation; Universal Connect 
 ### Additional customer insight coverage
 
 Include customers who never purchase, disengage without complaining, cancel, return or voluntarily recommend a product. Use optional interviews, exit surveys and consent-aware aggregate journey analytics to understand purchasing barriers, silent dissatisfaction and successful outcomes. Never require feedback to cancel or use intrusive tracking; respect opt-outs and distinguish observed behaviour from inferred motivations.
+
+### Community-derived discovery questions
+
+Extend existing permitted community research to identify recurring natural-language customer questions, unmet search intents and emerging terminology in public discussions and voluntary feedback. Feed anonymised or appropriately aggregated question themes into FUT-003 benchmark design and useful content planning. Treat these as research proxies rather than actual private AI query logs; respect platform terms, privacy and opt-outs. Reuse existing collection, deduplication and provenance controls without unsolicited outreach or automated promotional posting.
 
 ### Pre-development commercial demand validation
 
