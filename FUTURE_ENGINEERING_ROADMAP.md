@@ -24,6 +24,35 @@ Make TrillionAI Tech a recognisable, trusted destination for a broad range of le
 
 Use these priorities as decision criteria in future roadmap planning, architecture reviews, commercial launch planning and reinvestment. Assess qualified paying customer growth, activation, conversion, retention, churn, customer acquisition cost, lifetime value, payback period, contribution margin, verified customer outcomes, brand awareness, relevant search/AI visibility and referral share. Establish baselines and measurable targets before activation; distinguish observed results from forecasts. Support interoperable catalogues, discoverable public product documentation, transparent pricing and trustworthy evidence in future interface design when consistent with approved scope. No new implementation, expenditure, deployment or billing is authorised by this strategic lock. Preserve current engineering priorities and approval gates.
 
+## Customer Trust & Satisfaction Charter — Customer-first strategic principle
+
+Recorded 2026-11-29 following the owner's articulation of customer trust, satisfaction and paying-customer growth as the joint highest commercial priority. The owner's experience of misleading capability claims, hidden charges, lock-in and deployment barriers informs this direction. Customer acquisition must be earned through satisfaction, actual delivery and voluntary recommendations, not through trapping customers. This charter elaborates strategic Priority 1 and does not change active engineering commitments.
+
+### Core commitments
+
+- Put customers first: solve real needs, deliver genuine value and make satisfaction a primary success measure alongside sustainable paying-customer growth.
+- Promise only what can be demonstrated; clearly distinguish available, qualified, beta, planned and unsupported functionality. Disclose limitations, dependencies and prerequisites before purchase.
+- No hidden fees or surprise restrictions: disclose subscription allowances, metered usage, third-party costs, applicable taxes, renewal and cancellation terms before commitment. Require informed approval of additional spending and provide usage visibility and budget controls.
+- No coercive lock-in: customers should choose to remain because they benefit. Provide straightforward cancellation, clear ownership and licensing terms, practical data portability and source export where the product offers it; disclose any unavoidable platform or third-party constraints in advance.
+- For products marketed as deployable, demonstrate supported export, build and deployment paths independently. Clearly communicate required external accounts, hosting costs, platform approval and other prerequisites; do not promise universal deployment or app-store acceptance.
+- Protect customer privacy, security and autonomy. Avoid deceptive marketing, fabricated reviews, manipulative interfaces and coercive retention.
+- Treat customer complaints and failures as opportunities for accountable remediation and improvement. Encourage genuine voluntary referrals and feedback, including negative feedback.
+
+### Proposed implementation and qualification controls (subject to detailed approval)
+
+- Maintain a public capability and pricing truth register backed by TestLab evidence; reconcile claims with actual release versions and supported environments.
+- Include customer-perspective end-to-end qualification: discovery, signup, purchase, usage, export, deployment where supported, cancellation, data retrieval and support.
+- Test pricing disclosures, usage limits, billing correctness, cancellation flows, data ownership/portability, accessibility and failure recovery.
+- Define fair remediation, credit/refund eligibility and complaint escalation policies before commercial launch, consistent with applicable consumer rights. Do not imply an approved blanket refund or free-retry guarantee.
+- Track customer satisfaction, customer effort, support resolution, verified task completion, export/deployment success, billing complaints, unexpected charges, voluntary retention, referrals and paid customer growth. Establish evidence-based baselines and targets before activation.
+- Manager and Marketing should incorporate customer outcomes into recommendations; AppForge, TestLab, Secure, Identity, Observability, Universal Connect and Audit should support verifiable delivery and transparent controls within their approved scopes.
+
+### Commercial principle
+
+Earn the first payment through trust, earn subsequent payments through genuine delivered value, and earn recommendations through customer satisfaction. No claim of perfect reliability or universal capability; disclose failures honestly and correct them responsibly.
+
+This is a strategic charter, not a published customer contract, implemented feature set, or authorisation to spend, deploy, activate billing or expand current engineering. Specific commercial terms and release criteria require separate review and owner approval. Preserve all existing roadmap entries and qualification gates.
+
 ## Long-term ecosystem vision — One-stop shop
 
 **TrillionAI Tech — one ecosystem, one destination, from business creation to global expansion.**
