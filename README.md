@@ -353,6 +353,32 @@ All tool operations must be independently authorised.
 
 Customer-generated content, logs, and retrieved documents must not grant privileges or cause unauthorised actions.
 
+### LOCKED — Ecosystem-wide MCP & autonomous agent security qualification (2026-11-29)
+
+Owner-approved P0 production qualification standard. Extend the existing Secure Integration Gateway, AI agent security controls and production acceptance criteria to MCP and equivalent external tool execution interfaces. This is a qualification overlay, not a new standalone product, replacement gateway, integration authorisation or change to existing engineering order. Equivalent existing controls may satisfy a requirement when independently evidenced; do not duplicate or weaken them.
+
+| Gate | Required evidence |
+|---|---|
+| G01 | Approved MCP server/tool inventory, ownership, provenance, trust review and controlled onboarding; deny unknown tools by default. |
+| G02 | Independently enforced zero-trust authentication and authorisation; validate token issuer, audience, expiry and intended resource; prohibit token passthrough and confused-deputy access. |
+| G03 | Least-privilege per-agent, per-user, per-tenant and per-resource delegated permissions; deny privilege escalation and unauthorised actions. |
+| G04 | Treat tool descriptions, results, external content and model outputs as untrusted; test indirect prompt injection, tool poisoning and changed tool metadata; enforce policies outside the model. |
+| G05 | Scoped, short-lived credentials where supported, protected secrets, rotation and revocation; prohibit secrets in prompts, tool output and ordinary logs. |
+| G06 | Enforced tenant and session isolation, including cached context, tool results, queues and credentials; negative cross-tenant tests. |
+| G07 | Owner/customer spending and consequential-action approval controls, explicit transaction limits, replay protection and idempotency; fail closed when approvals or budgets cannot be verified. |
+| G08 | Isolate untrusted tools and execution environments with least privileges, resource limits and controlled filesystem/process access. |
+| G09 | Verify approved tool/server versions, integrity and dependencies; requalify material changes; use signed artefacts where available. |
+| G10 | Minimise disclosed data, enforce destination and data-handling policies and prevent unauthorised exfiltration; redact sensitive audit fields. |
+| G11 | Tested emergency stop, session termination, credential revocation and isolation of affected integrations; prevent new calls and reconcile in-flight operations safely. |
+| G12 | Tamper-evident, access-controlled audit evidence linking actor, delegated authority, policy decision, tool/version, approvals and outcome without unnecessary sensitive data. |
+| G13 | Deny-by-default network/egress policies where applicable, destination validation, SSRF protections and prevention of direct tool-execution bypasses. |
+| G14 | Continuous security telemetry, alerting, incident containment and controlled recovery; preserve independent product operation during gateway outages. |
+| G15 | Independent adversarial TestLab qualification of the preceding gates, including compromised agents, malicious servers, unauthorised payments, outage and bypass scenarios. |
+
+**Ownership:** Secure owns security policy and enforcement requirements; Universal Connect owns approved adapters and server/tool inventory; Identity owns authentication and delegated-authority contracts within its approved scope; Manager orchestrates only authorised actions; Ecosystem Core coordinates governance and emergency controls; Observability monitors; Audit preserves evidence; TestLab independently qualifies. Reuse existing implementations and agreed service boundaries. Customer-facing permissions and revocation must be understandable and accessible.
+
+**Execution and release rule:** Before implementing any changes, reconcile existing repositories, tests, architecture and approved reference code against each gate; map evidence to implemented/partial/missing/not applicable (with justified independent review). Verify applicable current MCP specifications and security guidance at implementation time. Engineer only verified gaps through existing product-specific change controls, regression tests and rollback plans. No existing product may be connected, modified or deployed merely because this standard is approved. Block production eligibility of affected autonomous external execution paths until all applicable gates pass independently; unknown or failed checks are not passes. Preserve existing stricter security, release and owner approval requirements. No spending, production deployment, live billing or new service connection is authorised by this documentation update. Implementation and operational enforcement remain unverified.
+
 ### Protected administrative operations
 
 High-risk actions include:
