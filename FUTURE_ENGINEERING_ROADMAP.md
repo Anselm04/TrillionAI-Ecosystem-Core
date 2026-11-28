@@ -318,6 +318,12 @@ Manager and Marketing coordinate research and prioritisation; Universal Connect 
 
 Include customers who never purchase, disengage without complaining, cancel, return or voluntarily recommend a product. Use optional interviews, exit surveys and consent-aware aggregate journey analytics to understand purchasing barriers, silent dissatisfaction and successful outcomes. Never require feedback to cancel or use intrusive tracking; respect opt-outs and distinguish observed behaviour from inferred motivations.
 
+### Pre-development commercial demand validation
+
+Before recommending significant investment in a new business or product, Manager should coordinate evidence-based opportunity validation using FUT-004 research. Identify unmet needs, target customers, existing alternatives, market saturation and differentiation; conduct voluntary interviews and surveys with genuine prospective customers; evaluate willingness to pay, purchasing barriers, realistic acquisition costs, operating costs, contribution margin and commercial feasibility. Distinguish stated interest from observed purchasing behaviour and document sample limitations, assumptions and uncertainty.
+
+Design proportionate, low-cost validation experiments, such as clearly labelled concept previews, waitlists and prototypes, with predefined success, pivot and stop criteria. Do not misrepresent product availability, fabricate demand or accept payments for unavailable products without a separately approved and transparent arrangement. Require explicit owner approval for expenditure, public experiments, deployment and development commitments. Preserve research evidence and recommend proceed, revise or defer decisions; periodically reassess changing demand. Reconcile existing Manager and Marketing capabilities before implementation, and reuse FUT-002 experimentation and FUT-003 acquisition measurement where appropriate. This extends FUT-004 rather than creating a separate product or initiative. Customer concerns remain meaningful input without a proof requirement; commercial viability conclusions require appropriate evidence.
+
 ### Validation
 Pilot a permitted source set; evaluate theme accuracy and coverage, trace concerns to requirements and independent tests; measure actual customer outcomes before wider rollout. Commercial reuse requires separate tenant, privacy and support qualification.
 
