@@ -8,6 +8,22 @@ Established: 2026-11-29
 
 This register captures future opportunities without expanding active engineering scope. Entries are deferred, not implementation or spending authorisations. Do not start engineering, purchase services, deploy, or activate billing from this register without explicit owner approval. Preserve existing priorities and qualification gates. Record evidence, dependencies, costs, risks and owner decisions before changing an entry's status.
 
+## LOCKED — Owner-approved strategic priorities (2026-11-29)
+
+These priorities govern long-term commercial success across TrillionAI Tech, not merely the marketing product. They are ranked in the owner's stated order. They do not supersede security, safety, legal obligations, release qualification or existing active engineering commitments.
+
+### Priority 1 — Acquire, convert and retain paying customers, now and into the future
+
+Customer growth is the highest commercial strategic priority: without paying customers, the ecosystem cannot sustain itself. Engineer for human-led and AI-mediated discovery, evaluation, recommendation and authorised purchasing. Prepare for agentic commerce and changing discovery channels rather than relying exclusively on traditional search or paid ads. Help other businesses acquire and retain their own customers through the same capabilities. Optimise qualified demand, conversion, customer success, voluntary retention, recurring revenue and sustainable contribution margin, not raw traffic or vanity metrics. FUT-003 is the highest-priority deferred commercial growth initiative; FUT-001 and FUT-002 complement it.
+
+### Priority 2 — Become the trusted one-stop AI shop and household/business brand
+
+Make TrillionAI Tech a recognisable, trusted destination for a broad range of legitimate customer needs, from personal and family use to businesses and enterprises. Offer an interconnected, modular ecosystem that can increasingly fulfil diverse tasks directly or through authorised integrations, with clear capability boundaries and human escalation where necessary. Aim to be consistently discoverable and recommended in relevant human searches, AI answers and agent-led comparisons worldwide. Earn visibility through useful products, accurate information, independent evidence, reliable service and customer satisfaction, never fabricated endorsements, spam, deceptive ranking tactics or misleading universal-capability claims. Universal search placement and household recognition are aspirations, not guarantees.
+
+### Application and success measures
+
+Use these priorities as decision criteria in future roadmap planning, architecture reviews, commercial launch planning and reinvestment. Assess qualified paying customer growth, activation, conversion, retention, churn, customer acquisition cost, lifetime value, payback period, contribution margin, verified customer outcomes, brand awareness, relevant search/AI visibility and referral share. Establish baselines and measurable targets before activation; distinguish observed results from forecasts. Support interoperable catalogues, discoverable public product documentation, transparent pricing and trustworthy evidence in future interface design when consistent with approved scope. No new implementation, expenditure, deployment or billing is authorised by this strategic lock. Preserve current engineering priorities and approval gates.
+
 ## Long-term ecosystem vision — One-stop shop
 
 **TrillionAI Tech — one ecosystem, one destination, from business creation to global expansion.**
@@ -49,6 +65,7 @@ Complete and qualify the current software foundation first; establish reliable o
 | --- | --- | --- |
 | FUT-001 | Autonomous Website Network & Revenue Engine | DEFERRED |
 | FUT-002 | Autonomous Revenue & Conversion Optimisation Engine | DEFERRED |
+| FUT-003 | Autonomous Customer Acquisition & Agentic Commerce Engine | DEFERRED — highest commercial growth priority |
 
 ## FUT-001 — Autonomous Website Network & Revenue Engine
 
@@ -160,6 +177,54 @@ Existing ecosystem engineering and qualification completed; ecosystem operationa
 ### Status
 
 DEFERRED — concept recorded only. No implementation, purchases, deployment, billing or production activation authorised.
+
+## FUT-003 — Autonomous Customer Acquisition & Agentic Commerce Engine
+
+### Objective and priority
+
+Highest-priority deferred commercial growth initiative under strategic Priority 1. Prepare TrillionAI and its customers for future human-led and AI-mediated discovery, comparison, recommendation, negotiation and authorised commerce, supporting sustainable paying-customer acquisition and retention across platforms.
+
+### Origin and assumptions
+
+Owner approved and locked this strategic direction on 2026-11-29. AI agents may increasingly mediate customer decisions, but adoption, protocol support, search visibility and commercial outcomes remain uncertain. Validate current standards, platform eligibility, integration terms and actual demand before engineering.
+
+### Proposed product responsibilities
+
+- Manager: opportunity matching, commercial orchestration, customer success, policy and approval controls.
+- Marketing: SEO, AI answer discoverability (GEO/AEO), useful content, brand visibility, reputation, attribution and acquisition analytics.
+- Universal Connect: interchangeable commerce protocol, search, catalogue and payment adapters.
+- AppForge: public product pages, structured data, customer journeys and accessible storefronts.
+- Identity and Secure: agent identity, scoped authorisation, consent, transaction integrity, privacy and fraud controls.
+- TestLab: independent protocol, security, accessibility, customer journey and sandbox transaction qualification.
+- Observability and Audit: reliability, attribution, evidence, security and transaction auditability.
+- Ecosystem Core: internal governance and cross-product coordination.
+
+### Proposed engineering scope
+
+- Maintain accurate, machine-readable service and product catalogues with current pricing, availability, terms, capabilities, eligibility, support and evidence.
+- Support conventional search, AI-assisted discovery, relevant citations, structured data, accessible public documentation and authorised feeds. Evaluate emerging standards such as ACP, UCP and agent payment protocols at implementation time; do not assume interoperability or availability.
+- Build interoperable agent-to-agent discovery, needs matching, quotation, bounded negotiation, checkout, onboarding, support and post-purchase interfaces.
+- Verify agent identity and delegated authority, apply scoped consent and spending limits, require confirmation where appropriate, use idempotency, auditable transaction records, revocation and safe failure behaviour.
+- Support transparent comparison and verified reputation, consent-aware attribution, referrals, customer retention and customer outcome measurement.
+- Keep adapters replaceable and platform-independent; support humans and AI agents equally, with Flutter administration and Node.js/TypeScript orchestration.
+- Measure paid customer acquisition, channel performance, conversion, retention, cost, margin and customer outcomes; distinguish causal evidence from correlations.
+- Offer qualified capabilities to other businesses commercially after internal validation and separate multi-tenant qualification.
+
+### Guardrails
+
+No spam, fabricated traffic, reviews, endorsements, covert tracking, deceptive search manipulation or guaranteed rankings/revenue. Respect platform terms, privacy, customer choice, consumer protection and data rights. No unauthorised purchases, negotiations, commitments or spending; preserve owner approvals and customer delegated authority. Sandbox transactions first. Do not expose private Ecosystem Core data or internal credentials.
+
+### Proposed validation stages
+
+1. Reconcile existing Manager, Marketing and Universal Connect capabilities; research current protocol standards and build a requirements/evidence matrix.
+2. Validate public catalogue accuracy and discovery interfaces in an isolated pilot; independently test identity, authorisation and sandbox transactions.
+3. With separate approval, run a limited internal customer-acquisition pilot with measured baseline, qualified leads, paid conversion, retention and cost.
+4. Expand across verified channels and integrate FUT-001 and FUT-002 where useful; prioritise demonstrated customer benefit and profitability.
+5. Qualify commercial multi-tenant operation, support, pricing, quotas, privacy, reliability and payment controls before customer release.
+
+### Activation gate and status
+
+DEFERRED — highest-priority future commercial growth initiative. Existing ecosystem engineering and qualification completed; ecosystem operational; funding available; explicit owner approval of scope, spending and deployment. Strategic priority does not authorise implementation or bypass release gates. No purchases, deployments, live billing or production activation authorised.
 
 ## Adding future entries
 
