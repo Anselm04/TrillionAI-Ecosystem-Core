@@ -8,6 +8,41 @@ Established: 2026-11-29
 
 This register captures future opportunities without expanding active engineering scope. Entries are deferred, not implementation or spending authorisations. Do not start engineering, purchase services, deploy, or activate billing from this register without explicit owner approval. Preserve existing priorities and qualification gates. Record evidence, dependencies, costs, risks and owner decisions before changing an entry's status.
 
+## Long-term ecosystem vision — One-stop shop
+
+**TrillionAI Tech — one ecosystem, one destination, from business creation to global expansion.**
+
+Recorded at the owner's request on 2026-11-29 as an overarching strategic vision, not a new active engineering commitment.
+
+Provide an interconnected, modular technology ecosystem that empowers individuals, small businesses and global enterprises to create, operate, protect and grow businesses. Enable customers to select and pay for the capabilities they need, with transparent pricing, no unlimited-usage promises, and no unnecessary contractual lock-in.
+
+### Long-term capability map
+
+| Capability | Intended outcome |
+| --- | --- |
+| Create | Turn ideas into viable businesses. |
+| Build | Generate and maintain apps, websites and games. |
+| Manage | Coordinate business operations and approved automation. |
+| Market | Attract qualified customers through ethical acquisition. |
+| Grow | Improve conversion, retention, revenue and sustainable profitability. |
+| Protect | Provide security, privacy and compliance support. |
+| Test | Independently verify quality and release readiness. |
+| Monitor | Observe performance, reliability and controlled recovery. |
+| Educate | Support learning and professional development. |
+| Connect | Integrate authorised external platforms and services. |
+| Manufacture | Explore future hardware, robotics and production capabilities. |
+| Power | Explore future computing and infrastructure capabilities. |
+
+### Customer growth and shared value
+
+Help customers attract, convert, serve and retain their own customers through measurable improvements. FUT-001 and FUT-002 are complementary deferred initiatives supporting this objective. Prioritise genuine value, customer trust, voluntary retention, transparent commercial terms and evidence-based outcomes over guaranteed revenue claims or manipulative marketing.
+
+### Strategic sequence and governance
+
+Complete and qualify the current software foundation first; establish reliable operations and recurring revenue; reinvest available profits into approved expansion. Future hardware, manufacturing, research and computing infrastructure require separate feasibility, funding, safety, compliance and owner approval. Preserve existing product scopes and qualification gates; do not interpret this vision as proof of current capabilities, authorisation to expand current engineering, or permission to spend, deploy or activate billing.
+
+**Vision statement:** Empowering people to turn ideas into reality, businesses into enterprises, and enterprises into global opportunities.
+
 ## Register
 
 | ID | Initiative | Status |
