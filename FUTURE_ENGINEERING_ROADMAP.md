@@ -63,6 +63,18 @@ Collect permitted feedback from customers and competitor users; include all conc
 
 This doctrine informs future competitive intelligence and customer feedback systems, including the proposed FUT-004 concept, pending separate approval of its engineering scope. It extends the Customer Trust & Satisfaction Charter without changing existing priorities or authorising expenditure, implementation or deployment.
 
+## LOCKED — Human-first ecosystem design & qualification standard (2026-11-29)
+
+Owner-approved design philosophy: Advanced Technology. Human Simplicity. Customers should not need technical expertise to benefit from technology. Listen without prejudice, understand the customer's desired outcome, explain costs and limitations plainly, and deliver independently verified value. Customer satisfaction and paying-customer growth remain the joint highest commercial priority.
+
+Design for non-technical beginners and professionals alike. Provide plain-language and accessible navigation, guided onboarding, natural-language goal entry, optional voice interaction, context-aware assistance, appropriate product selection, and progressively disclosed advanced controls. Allow customers to switch modes and correct the system's understanding. Keep necessary permissions, costs, product boundaries and approvals visible; never hide material decisions behind automation.
+
+Establish consistent customer-facing standards across products for transparent pricing, usage budgets, capability evidence, support and escalation, error accountability, ownership, portability, cancellation, accessibility, and respectful feedback. Capture every concern without requiring proof as a condition of listening or preventive design. Convert concerns into traceable requirements and independent TestLab scenarios. Test representative beginner and professional journeys from discovery through purchase, completion, supported deployment/export, help, cancellation and data retrieval. Include usability research with real consenting users, task completion, customer effort, satisfaction, accessibility, billing accuracy and support resolution metrics. Verify actual outcomes and clearly disclose unsupported or untested capabilities.
+
+Proposed shared frameworks FUT-004 through FUT-006 implement this direction after existing capabilities are reconciled. No duplicate engineering, scope expansion, spending, live billing or deployment is authorised. This is a future ecosystem-wide qualification requirement; detailed acceptance thresholds and commercial remediation policies require separate approval. Do not claim that all problems can be eliminated or that these capabilities are already implemented.
+
+**Design promise:** Easy to understand. Easy to navigate. Easy to trust. Easy to use. Easy to leave. Worth staying for.
+
 ## Long-term ecosystem vision — One-stop shop
 
 **TrillionAI Tech — one ecosystem, one destination, from business creation to global expansion.**
@@ -105,6 +117,9 @@ Complete and qualify the current software foundation first; establish reliable o
 | FUT-001 | Autonomous Website Network & Revenue Engine | DEFERRED |
 | FUT-002 | Autonomous Revenue & Conversion Optimisation Engine | DEFERRED |
 | FUT-003 | Autonomous Customer Acquisition & Agentic Commerce Engine | DEFERRED — highest commercial growth priority |
+| FUT-004 | Autonomous Competitive Intelligence & Customer Pain Point Engine | DEFERRED |
+| FUT-005 | Universal Customer Experience & Protection Framework | DEFERRED |
+| FUT-006 | Unified Intelligent Customer Interface & Adaptive Navigation Engine | DEFERRED |
 
 ## FUT-001 — Autonomous Website Network & Revenue Engine
 
@@ -264,6 +279,48 @@ No spam, fabricated traffic, reviews, endorsements, covert tracking, deceptive s
 ### Activation gate and status
 
 DEFERRED — highest-priority future commercial growth initiative. Existing ecosystem engineering and qualification completed; ecosystem operational; funding available; explicit owner approval of scope, spending and deployment. Strategic priority does not authorise implementation or bypass release gates. No purchases, deployments, live billing or production activation authorised.
+
+## FUT-004 — Autonomous Competitive Intelligence & Customer Pain Point Engine
+
+### Objective and origin
+Owner-approved on 2026-11-29. Continuously learn from customer feedback, including competitor users' experiences, and translate concerns into preventive product requirements rather than adjudicating third-party complaints.
+
+### Responsibilities and proposed scope
+Manager and Marketing coordinate research and prioritisation; Universal Connect provides permitted source adapters; Audit preserves provenance; TestLab independently verifies TrillionAI solutions. Collect permitted reviews, community feedback, support themes, product documentation and pricing information; include positive feedback and competitor strengths. Accept every expressed concern for internal learning without requiring proof, including isolated and conflicting accounts. Preserve context and source dates, deduplicate without erasing distinct experiences, track severity, themes, frequency and sampling limitations, and distinguish reported perceptions from independently established facts for external claims. Map each concern to preventive controls, usability improvements, communication, accountable owners and test evidence. Include TrillionAI's own feedback and monitor recurrence. Use privacy-preserving aggregation, authorised access and transparent methodology. No fabricated reviews, prohibited scraping, harassment or unsupported public allegations.
+
+### Validation
+Pilot a permitted source set; evaluate theme accuracy and coverage, trace concerns to requirements and independent tests; measure actual customer outcomes before wider rollout. Commercial reuse requires separate tenant, privacy and support qualification.
+
+### Activation and status
+DEFERRED. Existing ecosystem operational and qualified, scope reconciled, funding available and explicit owner approval required; no new spend or deployment authorised.
+
+## FUT-005 — Universal Customer Experience & Protection Framework
+
+### Objective and origin
+Owner-approved on 2026-11-29. Establish reusable customer-first experience and protection standards across all customer-facing TrillionAI products.
+
+### Responsibilities and proposed scope
+Ecosystem Core coordinates internal standards; Manager orchestrates customer success; Identity and Secure enforce permissions and privacy; AppForge and product teams implement reusable interfaces; Observability and Audit track reliability and evidence; TestLab qualifies independently. Provide upfront subscription and usage pricing, third-party cost disclosures, budgets, approval gates and billing alerts; verified capability registry with release-specific evidence, prerequisites and limitations; customer ownership and export controls, straightforward cancellation and accessible data retrieval; supported deployment guidance; respectful support, human escalation, complaint tracking and error attribution. Design fair remediation and refund/credit policies for separate approval and applicable consumer rights, without promising blanket refunds or free retries. Make customer effort, satisfaction, successful outcomes, unexpected charges, support resolution and voluntary retention measurable. Ensure accessibility, privacy, localisation and consistent controls across products. No hidden fees, coercive retention, deceptive claims or manipulative interfaces.
+
+### Validation
+Reconcile existing controls first; establish traceable common standards and independently test representative end-to-end customer journeys, billing, cancellation, portability, supported deployment, accessibility, failure recovery and support. Use consenting user research and measured outcomes; approve rollout only after evidence and owner review.
+
+### Activation and status
+DEFERRED. Existing ecosystem operational and qualified, scope reconciled, funding available and explicit owner approval required; no new spend, live billing or deployment authorised.
+
+## FUT-006 — Unified Intelligent Customer Interface & Adaptive Navigation Engine
+
+### Objective and origin
+Owner-approved on 2026-11-29. Give customers one understandable entry point to the ecosystem regardless of their technical experience, while retaining professional controls and product independence.
+
+### Responsibilities and proposed scope
+Manager coordinates goal understanding and task routing; Interactive Agent Engine supplies conversational and optional voice interfaces; AppForge and product teams deliver shared Flutter UI components with Node.js/TypeScript orchestration; Universal Connect exposes authorised capability interfaces; Identity and Secure enforce scopes and tenant boundaries; TestLab and Observability validate usability, reliability and accessibility. Provide a natural-language entry point such as "What would you like to accomplish today?", unified search and navigation, guided onboarding, contextual assistance, beginner and professional modes with reversible switching, accessible multimodal interaction, clear progress and understandable errors. Confirm requirements proportionately, explain recommended products and alternatives, expose costs, prerequisites and limitations before commitment, and obtain explicit approvals for spending and consequential actions. Preserve direct product access, source/API controls where supported, cancellation and portability. Avoid forced bundles, opaque routing, unsupported capability promises, manipulative personalisation and unnecessary collection of personal data. Keep private Ecosystem Core administration separate from public interfaces.
+
+### Validation
+Prototype representative novice and professional journeys; test with consenting users and assistive technologies; measure task success, comprehension, navigation effort, errors, accessibility, customer satisfaction and safe approval handling. Independently qualify routing, tenant isolation, recovery and supported workflows before phased rollout.
+
+### Activation and status
+DEFERRED. Existing ecosystem operational and qualified, scope reconciled, funding available and explicit owner approval required; no new spend or deployment authorised.
 
 ## Adding future entries
 
