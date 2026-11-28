@@ -44,6 +44,18 @@ Owner-approved principle (2026-11-29): make human understanding and the emotiona
 
 Interpret "the customer is always right" as an unconditional commitment to hear, understand, respect and treat customers fairly, not an obligation to accept every factual assertion or fulfil unsafe, unlawful or impossible requests. If a technically correct system leaves a customer confused or unheard, treat that as a potential experience defect under the existing feedback doctrine and human-first qualification standard. Preserve this principle as the company scales, and earn differentiation through demonstrated customer outcomes rather than unsupported claims about competitors.
 
+### Customer-first decision checklist
+
+Apply the existing charter through five questions in every material product, engineering or commercial decision, regardless of company size:
+
+1. Does this benefit the customer?
+2. Does this make their experience easier?
+3. Does this strengthen their trust in us?
+4. Does this deliver genuine value for their money?
+5. Would we be happy receiving this service ourselves?
+
+If an answer is negative or uncertain, reconsider the approach, document trade-offs and seek evidence or customer feedback as appropriate. Customer satisfaction must not become secondary to technological advancement, revenue targets or expansion. Apply this checklist alongside existing safety, security, legal, reliability and approval requirements; it consolidates the preceding commitments into a practical decision tool rather than creating additional engineering scope.
+
 ### Proposed implementation and qualification controls (subject to detailed approval)
 
 - Maintain a public capability and pricing truth register backed by TestLab evidence; reconcile claims with actual release versions and supported environments.
