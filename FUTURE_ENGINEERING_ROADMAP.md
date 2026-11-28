@@ -53,6 +53,16 @@ Earn the first payment through trust, earn subsequent payments through genuine d
 
 This is a strategic charter, not a published customer contract, implemented feature set, or authorisation to spend, deploy, activate billing or expand current engineering. Specific commercial terms and release criteria require separate review and owner approval. Preserve all existing roadmap entries and qualification gates.
 
+## Customer-first feedback doctrine — Owner direction (2026-11-29)
+
+Treat every expressed customer concern as meaningful input, irrespective of whether the customer supplies evidence, whether the underlying event can be independently established, or whether a misunderstanding contributed to the experience. The purpose of competitor-feedback research is to learn how not to reproduce frustrations, not to adjudicate complaints against competitors. Do not make proof a prerequisite for listening, empathy, inclusion in the research backlog or consideration of preventive engineering.
+
+Human trust, expectations, perceived fairness, uncertainty, purchasing anxiety, autonomy and satisfaction must be central design considerations. Acknowledge customer experiences respectfully, including minority views and conflicting accounts. Preserve the distinction between an experience as reported and independently established facts when publishing claims or making consequential decisions about third parties. This distinction must never be used to dismiss a customer's concern.
+
+Collect permitted feedback from customers and competitor users; include all concerns, even isolated ones. Group themes without erasing original meaning; track frequency and severity without treating frequency as proof or excluding uncommon concerns. Translate concerns into proposed preventive controls, clearer communication, usability improvements, transparent costs, support and customer-journey tests. Prioritise by customer impact, risk and feasibility; no complaint is excluded merely for lack of proof. Independently test TrillionAI's own proposed solutions and advertised capabilities. For financial disputes, security incidents or other consequential actions, investigate relevant facts fairly while continuing to support the customer.
+
+This doctrine informs future competitive intelligence and customer feedback systems, including the proposed FUT-004 concept, pending separate approval of its engineering scope. It extends the Customer Trust & Satisfaction Charter without changing existing priorities or authorising expenditure, implementation or deployment.
+
 ## Long-term ecosystem vision — One-stop shop
 
 **TrillionAI Tech — one ecosystem, one destination, from business creation to global expansion.**
