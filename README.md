@@ -660,3 +660,8 @@ Third-party libraries and technologies retain their respective licences.
 It must be independently developed, secured, tested, and certified before connecting to production systems.
 
 **TrillionAI Ecosystem Core — One Private Intelligence. One Connected Ecosystem. Complete Operational Control.**
+
+
+## Owner-approved technology intelligence integration
+
+See [cross-product engineering and kitset qualification requirements](design/LOCKED_TECHNOLOGY_INTELLIGENCE_INTEGRATION_2026-12-10.md). This records why each capability matters, its product owner, and independent TestLab acceptance. Requirements are not implementation evidence; reconcile existing source first.
