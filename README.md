@@ -250,7 +250,7 @@ Examples:
 | Identity | Read authorised account statistics, without exposing credentials |
 | AppForge | Read approved build and deployment status |
 | Marketing | Read permitted campaign and performance metrics |
-| Secure | Receive approved security assessments and policy decisions |
+| TrillionOS-Security | Receive approved security assessments and policy decisions |
 | Education | Read approved enrolment and learning metrics |
 | Stripe | Read appropriate financial events and subscription status |
 
@@ -401,7 +401,7 @@ Owner-approved P0 production qualification standard. Extend the existing Secure 
 | G14 | Continuous security telemetry, alerting, incident containment and controlled recovery; preserve independent product operation during gateway outages. |
 | G15 | Independent adversarial TestLab qualification of the preceding gates, including compromised agents, malicious servers, unauthorised payments, outage and bypass scenarios. |
 
-**Ownership:** Secure owns security policy and enforcement requirements; Universal Connect owns approved adapters and server/tool inventory; Identity owns authentication and delegated-authority contracts within its approved scope; Manager orchestrates only authorised actions; Ecosystem Core coordinates governance and emergency controls; Observability monitors; Audit preserves evidence; TestLab independently qualifies. Reuse existing implementations and agreed service boundaries. Customer-facing permissions and revocation must be understandable and accessible.
+**Ownership:** TrillionOS-Security owns security policy and enforcement requirements; Universal Connect owns approved adapters and server/tool inventory; Identity owns authentication and delegated-authority contracts within its approved scope; Manager orchestrates only authorised actions; Ecosystem Core coordinates governance and emergency controls; Observability monitors; Audit preserves evidence; TestLab independently qualifies. Reuse existing implementations and agreed service boundaries. Customer-facing permissions and revocation must be understandable and accessible.
 
 **Execution and release rule:** Before implementing any changes, reconcile existing repositories, tests, architecture and approved reference code against each gate; map evidence to implemented/partial/missing/not applicable (with justified independent review). Verify applicable current MCP specifications and security guidance at implementation time. Engineer only verified gaps through existing product-specific change controls, regression tests and rollback plans. No existing product may be connected, modified or deployed merely because this standard is approved. Block production eligibility of affected autonomous external execution paths until all applicable gates pass independently; unknown or failed checks are not passes. Preserve existing stricter security, release and owner approval requirements. No spending, production deployment, live billing or new service connection is authorised by this documentation update. Implementation and operational enforcement remain unverified.
 
