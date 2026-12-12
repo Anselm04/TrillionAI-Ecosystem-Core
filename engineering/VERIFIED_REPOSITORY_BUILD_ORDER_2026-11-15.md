@@ -29,7 +29,7 @@ Owner: Anselm04 / TrillionAI Tech
 
 ## Planned product lanes not found as dedicated repositories
 
-The available connected GitHub repository search did **not** return separate repositories named TrillionAI Secure, TrillionAI Education, or TrillionAI Elite at this audit point. Do not imply that those products are implemented or completed. TrillionAI Secure is still a planned seL4-inspired security platform and should not be confused with the independent `TrillionAI-Audit` reference-driven verification product or `TrillionEngine` security experiments. Education and Elite remain planned product/business delivery lanes until real source repositories or implementation evidence is established.
+At the original audit point, the security repository was not identified. As clarified on 2026-12-13, [TrillionOS-Security](https://github.com/Anselm04/TrillionOS-Security) is the sole designated security project repository. Its existence does not establish implementation or qualification status. It should not be confused with the independent `TrillionAI-Audit` reference-driven verification product or `TrillionEngine` security experiments. Education and Elite remain planned product/business delivery lanes until real source repositories or implementation evidence is established.
 
 ## Current engineering work — AppForge first
 
