@@ -113,7 +113,7 @@ The platform is intended to coordinate the following independently operated prod
 | TrillionAI Identity | Authentication, identity and access management |
 | AppForge | Autonomous application development |
 | TrillionAI Marketing | Campaigns, customer acquisition and marketing automation |
-| TrillionAI Secure | Security protection, isolation and policy enforcement |
+| TrillionOS-Security | Security protection, isolation and policy enforcement |
 | TrillionAI Education | Learning, courses and customer education |
 | TrillionAI Website | Company website, product discovery and customer acquisition |
 | Future TrillionAI Products | Additional independently managed services |
