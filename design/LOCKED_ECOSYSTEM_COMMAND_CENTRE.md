@@ -47,7 +47,7 @@ Render individual cards for:
 3. TrillionAI Observability
 4. TrillionAI Marketing
 5. TrillionAI Education
-6. TrillionAI Secure
+6. TrillionOS-Security
 7. TrillionAI Website / Platform
 
 Every card should show, where available and authorised:
