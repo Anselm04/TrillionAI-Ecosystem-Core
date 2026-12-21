@@ -1,0 +1,3 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {planTasks,summarizeFinance} from '../src/orchestration.mjs';
+test('dependencies and approvals remain separate',()=>{const r=planTasks([{id:'a',priority:1,dependencies:[]},{id:'b',priority:2,dependencies:['a']}]);assert.equal(r[0].state,'BLOCKED');assert.equal(r[1].executionAuthorized,false);});
+test('finance never combines currencies',()=>{const r=summarizeFinance([{id:'1',currency:'NZD',kind:'revenue',minorUnits:100},{id:'2',currency:'USD',kind:'expense',minorUnits:50}]);assert.equal(r.length,2);assert.equal(r[0].reconciled,false);});
